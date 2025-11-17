@@ -1,0 +1,10 @@
+ipk,jarak_rumah,transportasi,semester,uang_saku,kerja_sampingan,recommendation
+3.5,5,motor,3,800000,False,HMJ
+3.2,10,mobil,5,1200000,True,UKM Geniwangi
+3.7,7,motor,5,500000,False,HMJ
+3.5,3,sepeda,3,500000,False, UKM IMAM
+3.5,1,jalan kaki,3,800000,True,UKM Racana
+3.5,2,motor,3,500000,True, UKM IMAM
+3.8,1,jalan kaki,4,500000,True,UKM Racana
+3.0,10,motor,5,500000,True,UKM Geniwangi
+3.0,5,motor,3,500000,False,HMJ3,1,jalan kaki,5,300000,True,UKM Racana
